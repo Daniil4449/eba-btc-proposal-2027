@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>EBA Business Trip Concierge — Management Proposal 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  /* ===== Бренд EBA: кольори з ebainfo.org/logo-rules ===== */
+  :root {
+    --blue: #212CD0;          /* EBA Persian Blue — основний */
+    --blue2: #0066FF;         /* EBA Brandeis Blue — другий синій */
+    --blue-ink: #0D1650;      /* темний синій для заголовків (від Persian Blue) */
+    --blue-soft: #EEEFFC;     /* світлий синій фон */
+    --blue-line: #D3D6F5;
+    --yellow: #FAAF40;        /* EBA Hunyadi Yellow — акцент */
+    --yellow-soft: #FEF2DF;
+    --text: #161D3A;
+    --muted: #565D7A;
+    --line: #E4E6F0;
+    --bg: #FFFFFF;
+    --bg-tint: #F6F7FB;
+    --radius: 14px;
+    --ease-out: cubic-bezier(.22,.61,.36,1);
+    --sidebar: 250px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 24px; -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: 'Montserrat', 'Gilroy', system-ui, sans-serif;
+    font-size: 16px; line-height: 1.65; color: var(--text); background: var(--bg);
+    overflow-x: hidden; -webkit-font-smoothing: antialiased;
+  }
+  img, svg { max-width: 100%; display: block; }
+  a { color: inherit; }
+  strong { font-weight: 700; color: var(--blue-ink); }
+
+  /* ===== Progress ===== */
+  .progress { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: var(--yellow); z-index: 60; }
+
+  /* ===== Hero ===== */
+  .hero { border-bottom: 1px solid var(--line); background: var(--bg); }
+  .hero-inner { max-width: 1240px; margin: 0 auto; padding: 28px 20px 48px; }
+  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 56px; }
+  .brand-logo { height: 60px; width: auto; }
+  .brand-word { font-weight: 800; font-size: 22px; letter-spacing: .5px; color: var(--blue); }
+  .brand-sub { font-size: 12px; color: var(--muted); line-height: 1.3; border-left: 1px solid var(--line); padding-left: 12px; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: var(--blue); margin-bottom: 18px; }
+  .eyebrow::before { content: ''; width: 24px; height: 3px; background: var(--yellow); border-radius: 2px; }
+  .hero h1 { font-size: clamp(30px, 5.2vw, 56px); line-height: 1.08; font-weight: 800; color: var(--blue-ink); letter-spacing: -1px; max-width: 16ch; }
+  .hero .subtitle { font-size: clamp(18px, 2.2vw, 24px); font-weight: 500; color: var(--blue); margin-top: 12px; }
+  .hero-grid { display: grid; gap: 28px; margin-top: 40px; }
+  .position-card { background: var(--blue); color: #fff; border-radius: var(--radius); padding: 26px 26px 28px; position: relative; overflow: hidden; }
+  .position-card .label { font-size: 12px; text-transform: uppercase; letter-spacing: 1.4px; color: rgba(255,255,255,.75); font-weight: 600; }
+  .position-card .title { font-size: clamp(20px, 2.4vw, 26px); font-weight: 700; line-height: 1.25; margin-top: 10px; color: #fff; }
+  .position-card .bar { width: 48px; height: 4px; background: var(--yellow); border-radius: 2px; margin-top: 18px; }
+  .hero-thesis { font-size: 17px; color: var(--text); align-self: center; }
+  .hero-thesis p + p { margin-top: 12px; }
+  .draft-note { font-size: 13px; color: var(--muted); margin-top: 28px; }
+
+  /* ===== Layout ===== */
+  .layout { max-width: 1240px; margin: 0 auto; padding: 0 20px 80px; display: flex; gap: 48px; align-items: flex-start; }
+  .main { flex: 1; min-width: 0; }
+
+  /* ===== Sidebar (desktop) ===== */
+  .sidebar { width: var(--sidebar); flex-shrink: 0; position: sticky; top: 24px; margin-top: 48px; max-height: calc(100vh - 48px); overflow-y: auto; }
+  .toc-title { font-size: 12px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: var(--muted); padding: 0 0 12px 14px; }
+  .toc a { display: flex; gap: 10px; padding: 9px 12px 9px 14px; font-size: 14px; line-height: 1.35; text-decoration: none; color: var(--muted); border-left: 2px solid var(--line); transition: color .15s var(--ease-out), border-color .15s var(--ease-out), background-color .15s var(--ease-out); }
+  .toc a .n { font-variant-numeric: tabular-nums; font-weight: 600; min-width: 20px; color: var(--blue-line); transition: color .15s var(--ease-out); }
+  .toc a:hover { color: var(--blue-ink); background: var(--bg-tint); }
+  .toc a.active { color: var(--blue-ink); font-weight: 600; border-left-color: var(--yellow); background: var(--bg-tint); }
+  .toc a.active .n { color: var(--blue); }
+
+  /* ===== Mobile TOC ===== */
+  .mbar { display: none; position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .mbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px; }
+  .mbar-current { font-size: 14px; font-weight: 600; color: var(--blue-ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+  .mbar-btn { flex-shrink: 0; font: inherit; font-size: 14px; font-weight: 600; color: #fff; background: var(--blue); border: 0; border-radius: 10px; padding: 9px 14px; cursor: pointer; }
+  .mbar-btn:active { transform: scale(.97); }
+  .drawer { position: fixed; inset: 0; z-index: 70; visibility: hidden; }
+  .drawer.open { visibility: visible; }
+  .drawer-bg { position: absolute; inset: 0; background: rgba(13,22,80,.35); opacity: 0; transition: opacity .2s var(--ease-out); }
+  .drawer.open .drawer-bg { opacity: 1; }
+  .drawer-panel { position: absolute; left: 0; right: 0; bottom: 0; background: #fff; border-radius: 18px 18px 0 0; padding: 18px 12px 28px; max-height: 80vh; overflow-y: auto; transform: translateY(100%); transition: transform .26s var(--ease-out); }
+  .drawer.open .drawer-panel { transform: translateY(0); }
+  .drawer-head { display: flex; justify-content: space-between; align-items: center; padding: 0 8px 12px; }
+  .drawer-close { font: inherit; font-size: 14px; color: var(--muted); background: var(--bg-tint); border: 0; border-radius: 8px; padding: 6px 12px; cursor: pointer; }
+
+  /* ===== Sections ===== */
+  .section { padding: 64px 0 8px; scroll-margin-top: 16px; }
+  .section + .section { border-top: 1px solid var(--line); margin-top: 56px; }
+  .s-head { margin-bottom: 28px; }
+  .s-num { font-size: 13px; font-weight: 700; letter-spacing: 1.4px; color: var(--blue); text-transform: uppercase; }
+  .s-num span { display: inline-block; background: var(--yellow); color: var(--blue-ink); border-radius: 6px; padding: 1px 8px; margin-right: 8px; }
+  .section h2 { font-size: clamp(24px, 3.2vw, 34px); line-height: 1.2; font-weight: 700; color: var(--blue-ink); letter-spacing: -.4px; margin-top: 12px; max-width: 26ch; }
+  .lead { font-size: 18px; color: var(--text); margin-top: 14px; max-width: 64ch; }
+  h3 { font-size: 18px; line-height: 1.35; font-weight: 700; color: var(--blue-ink); }
+  .muted { color: var(--muted); }
+  .note { font-size: 14px; color: var(--muted); margin-top: 16px; display: flex; gap: 10px; }
+  .note::before { content: 'i'; flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; border: 1.5px solid var(--blue-line); color: var(--blue); font-size: 12px; font-weight: 700; display: grid; place-items: center; font-style: normal; margin-top: 1px; }
+  ul.list { list-style: none; display: grid; gap: 8px; }
+  ul.list li { position: relative; padding-left: 20px; }
+  ul.list li::before { content: ''; position: absolute; left: 2px; top: .68em; width: 7px; height: 7px; border-radius: 2px; background: var(--blue); }
+  ul.list.y li::before { background: var(--yellow); }
+
+  /* ===== Block 2: Roles + chart ===== */
+  .roles { display: grid; gap: 16px; }
+  .role { border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; display: grid; gap: 12px; align-content: start; }
+  .role-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .role-idx { font-size: 13px; font-weight: 700; color: var(--blue); }
+  .role-share { font-size: 22px; font-weight: 800; color: var(--blue-ink); font-variant-numeric: tabular-nums; }
+  .role-fact { margin-top: 4px; padding-top: 12px; border-top: 1px dashed var(--line); font-size: 15px; }
+  .role-fact b { font-size: 20px; color: var(--blue-ink); background: linear-gradient(transparent 62%, var(--yellow-soft) 62%); padding: 0 2px; }
+  .time { margin-top: 28px; background: var(--bg-tint); border-radius: var(--radius); padding: 24px; display: grid; gap: 24px; align-items: center; }
+  .stack { display: flex; height: 18px; border-radius: 9px; overflow: hidden; background: var(--line); }
+  .stack i { display: block; height: 100%; width: 0; transition: width .9s var(--ease-out); }
+  .stack i:nth-child(1) { background: var(--blue); }
+  .stack i:nth-child(2) { background: var(--blue2); }
+  .stack i:nth-child(3) { background: var(--yellow); }
+  .legend { display: grid; gap: 10px; margin-top: 16px; font-size: 15px; }
+  .legend div { display: flex; gap: 10px; align-items: center; }
+  .legend .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .legend .pct { font-weight: 700; color: var(--blue-ink); min-width: 42px; font-variant-numeric: tabular-nums; }
+
+  /* ===== Block 3: KPI ===== */
+  .kpis { display: flex; flex-wrap: wrap; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  .kpi { flex: 1 1 150px; background: #fff; padding: 22px 18px; display: grid; gap: 6px; align-content: start; }
+  .kpi .v { font-size: clamp(34px, 4.4vw, 48px); font-weight: 800; line-height: 1; color: var(--blue-ink); font-variant-numeric: tabular-nums; letter-spacing: -1px; }
+  .kpi .v::after { content: ''; display: block; width: 28px; height: 3px; background: var(--yellow); border-radius: 2px; margin-top: 12px; }
+  .kpi .l { font-size: 14px; color: var(--muted); line-height: 1.4; }
+  .partner { margin-top: 24px; display: grid; gap: 20px; background: var(--blue-ink); color: #fff; border-radius: var(--radius); padding: 26px; }
+  .partner .tag { font-size: 12px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: var(--yellow); }
+  .partner h3 { color: #fff; font-size: 22px; margin-top: 8px; }
+  .partner p { color: rgba(255,255,255,.88); }
+  .partner .sum { font-size: clamp(30px, 4vw, 40px); font-weight: 800; color: var(--yellow); line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .partner .sum small { display: block; font-size: 14px; font-weight: 500; color: rgba(255,255,255,.8); margin-top: 6px; line-height: 1.45; }
+  .partner .warn { font-size: 13.5px; border-top: 1px solid rgba(255,255,255,.18); padding-top: 14px; color: rgba(255,255,255,.8); }
+
+  .pf { margin-top: 40px; }
+  .pf h3 { margin-bottom: 18px; }
+  .pf-row { display: grid; gap: 8px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .pf-row:first-of-type { border-top: 1px solid var(--line); }
+  .pf-meta { display: flex; flex-direction: column; gap: 2px; }
+  .pf-name { font-weight: 600; color: var(--blue-ink); }
+  .pf-nums { font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .pf-nums b { color: var(--blue-ink); font-size: 16px; }
+  .pf-track { position: relative; height: 10px; background: var(--bg-tint); border-radius: 5px; }
+  .pf-plan { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--blue-ink); border-radius: 1px; }
+  .pf-fact { height: 100%; width: 0; border-radius: 5px; background: var(--blue); transition: width .9s var(--ease-out); }
+  .pf-fact.ok { background: var(--blue); }
+  .pf-fact.low { background: var(--yellow); }
+  .pf-pct { font-size: 13px; font-weight: 700; color: var(--blue); }
+  .pf-pct.low { color: #8A5200; }
+  .pf-key { display: flex; gap: 20px; flex-wrap: wrap; font-size: 13px; color: var(--muted); margin-top: 14px; }
+  .pf-key span { display: inline-flex; align-items: center; gap: 8px; }
+  .pf-key i { display: inline-block; width: 14px; height: 8px; border-radius: 3px; background: var(--blue); }
+  .pf-key i.p { width: 2px; height: 14px; background: var(--blue-ink); border-radius: 1px; }
+  .pf-key i.l { background: var(--yellow); }
+  .conclusion { margin-top: 28px; border-left: 4px solid var(--yellow); background: var(--yellow-soft); border-radius: 0 var(--radius) var(--radius) 0; padding: 20px 22px; }
+  .conclusion .t { font-size: 12px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: #7A4A00; margin-bottom: 6px; }
+
+  /* ===== Block: Operational model ===== */
+  .steps { counter-reset: s; display: grid; gap: 0; }
+  .step { counter-increment: s; display: grid; grid-template-columns: 44px 1fr; gap: 14px; padding: 16px 0; border-bottom: 1px solid var(--line); align-items: start; }
+  .step:first-child { border-top: 1px solid var(--line); }
+  .step::before { content: counter(s, decimal-leading-zero); font-weight: 700; font-size: 14px; color: var(--blue); background: var(--blue-soft); border-radius: 8px; height: 32px; display: grid; place-items: center; font-variant-numeric: tabular-nums; }
+  .step p { padding-top: 4px; }
+
+  /* ===== Block 4: Rationale ===== */
+  .thesis { font-size: clamp(20px, 2.6vw, 28px); line-height: 1.35; font-weight: 600; color: var(--blue-ink); max-width: 30ch; padding-left: 22px; border-left: 4px solid var(--yellow); }
+  .aspects { display: grid; gap: 16px; margin-top: 32px; }
+  .aspect { border-radius: var(--radius); padding: 24px; background: var(--bg-tint); }
+  .aspect .k { font-size: 13px; font-weight: 700; color: var(--blue); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 8px; }
+  .scope { margin-top: 32px; }
+  .scope h3 { margin-bottom: 14px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+  .chip { border: 1px solid var(--blue-line); border-radius: 999px; padding: 8px 16px; font-size: 14.5px; font-weight: 500; color: var(--blue-ink); background: #fff; }
+
+  /* ===== Block 5: New role ===== */
+  .shift { display: grid; gap: 14px; align-items: stretch; margin-bottom: 32px; }
+  .shift-card { border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; }
+  .shift-card .k { font-size: 12px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: var(--muted); }
+  .shift-card .r { font-size: 18px; font-weight: 700; color: var(--blue-ink); margin-top: 6px; line-height: 1.3; }
+  .shift-card.to { border-color: var(--blue); background: var(--blue); }
+  .shift-card.to .k { color: rgba(255,255,255,.75); }
+  .shift-card.to .r { color: #fff; }
+  .shift-arrow { display: grid; place-items: center; color: var(--blue); font-size: 22px; font-weight: 700; transform: rotate(90deg); }
+  .keep { background: var(--blue-soft); border-radius: var(--radius); padding: 22px 24px; margin-bottom: 24px; }
+  .keep h3 { margin-bottom: 10px; }
+  .areas { display: grid; gap: 0; border-top: 1px solid var(--line); }
+  .area { display: grid; gap: 6px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .area-name { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; font-weight: 700; color: var(--blue-ink); font-size: 17px; }
+  .area-name i { font-style: normal; font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 6px; background: var(--bg-tint); color: var(--blue); flex-shrink: 0; }
+  .area-name i.base { background: var(--line); color: var(--muted); }
+  .area-name i.new { background: var(--yellow-soft); color: #7A4A00; }
+
+  /* ===== Block 6: Priorities ===== */
+  .prios { display: grid; gap: 16px; }
+  .prio { border-radius: var(--radius); padding: 26px 24px; border: 1px solid var(--line); display: grid; gap: 16px; align-content: start; position: relative; }
+  .prio .no { font-size: 44px; line-height: 1; font-weight: 800; color: var(--blue-soft); -webkit-text-stroke: 1.5px var(--blue); }
+  .prio:nth-child(1) { border-top: 4px solid var(--blue); }
+  .prio:nth-child(2) { border-top: 4px solid var(--blue2); }
+  .prio:nth-child(3) { border-top: 4px solid var(--yellow); }
+
+  /* ===== Block 7: KPI 2027 ===== */
+  .badge { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: #7A4A00; background: var(--yellow-soft); border-radius: 999px; padding: 6px 14px; margin-top: 16px; }
+  .badge::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--yellow); }
+  .ktable { width: 100%; border-collapse: collapse; margin-top: 8px; }
+  .ktable th { text-align: left; font-size: 12px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted); padding: 12px 16px; border-bottom: 2px solid var(--blue-ink); }
+  .ktable td { padding: 18px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .ktable td.name { font-weight: 600; color: var(--blue-ink); width: 34%; }
+  .ktable td.goal { width: 22%; }
+  .ktable td.goal b { font-size: 26px; font-weight: 800; color: var(--blue-ink); font-variant-numeric: tabular-nums; line-height: 1.1; display: block; }
+  .ktable td.goal b.txt { font-size: 16px; line-height: 1.35; }
+  .ktable td.base { width: 14%; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .ktable td.comm { font-size: 14.5px; color: var(--muted); }
+  .cell-label { display: none; }
+  .deps { display: grid; gap: 14px; margin-top: 28px; }
+  .dep { border-left: 4px solid var(--blue); background: var(--bg-tint); border-radius: 0 var(--radius) var(--radius) 0; padding: 18px 20px; font-size: 15px; }
+  .dep.y { border-left-color: var(--yellow); background: var(--yellow-soft); }
+
+  /* ===== Block 8: Support ===== */
+  .support { display: grid; gap: 0; border-top: 1px solid var(--line); }
+  .sup { display: grid; gap: 8px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+  .sup-name { display: flex; align-items: baseline; gap: 12px; font-weight: 700; color: var(--blue-ink); font-size: 17px; }
+  .sup-name::before { content: ''; width: 10px; height: 10px; border-radius: 50%; background: var(--blue); flex-shrink: 0; transform: translateY(-1px); }
+  .hub { margin-bottom: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 14px; color: var(--muted); }
+  .hub b { color: #fff; background: var(--blue); border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 600; }
+  .hub span { border: 1px solid var(--blue-line); border-radius: 999px; padding: 5px 12px; color: var(--blue-ink); font-weight: 500; }
+
+  /* ===== Block 9: Roadmap ===== */
+  .road { display: grid; gap: 0; position: relative; }
+  .stage { position: relative; padding: 0 0 32px 44px; }
+  .stage::before { content: ''; position: absolute; left: 11px; top: 26px; bottom: 0; width: 2px; background: var(--blue-line); }
+  .stage:last-child::before { display: none; }
+  .stage .dot { position: absolute; left: 0; top: 2px; width: 24px; height: 24px; border-radius: 50%; background: #fff; border: 2px solid var(--blue); display: grid; place-items: center; }
+  .stage .dot::after { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--blue); }
+  .stage.cond .dot { border-color: var(--yellow); }
+  .stage.cond .dot::after { background: var(--yellow); }
+  .stage.future .dot { border-style: dashed; }
+  .stage.future .dot::after { background: transparent; }
+  .stage .when { font-size: 12px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: var(--blue); }
+  .stage.cond .when { color: #7A4A00; }
+  .stage h3 { margin: 6px 0 10px; }
+  .stage-box { border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; }
+  .stage.now .stage-box { border-color: var(--blue); background: var(--blue-soft); }
+  .stage.future .stage-box { border-style: dashed; }
+  .distinct { margin-top: 8px; display: grid; gap: 14px; }
+  .distinct div { border-radius: var(--radius); padding: 18px 20px; background: var(--bg-tint); }
+  .distinct .k { font-size: 12px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: var(--blue); margin-bottom: 6px; }
+
+  /* ===== Block 10: Approval ===== */
+  .approve { display: grid; gap: 0; counter-reset: a; border-top: 1px solid var(--line); }
+  .approve li { list-style: none; counter-increment: a; display: grid; grid-template-columns: 40px 1fr; gap: 14px; padding: 18px 0; border-bottom: 1px solid var(--line); font-size: 16.5px; }
+  .approve li::before { content: counter(a); width: 32px; height: 32px; border-radius: 50%; background: var(--blue); color: #fff; font-weight: 700; font-size: 14px; display: grid; place-items: center; }
+  .final { margin-top: 40px; background: var(--blue); color: #fff; border-radius: var(--radius); padding: 32px 28px; }
+  .final .t { font-size: 12px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: var(--yellow); margin-bottom: 12px; }
+  .final p { font-size: clamp(18px, 2.2vw, 22px); line-height: 1.45; font-weight: 600; max-width: 46ch; }
+  .footer-note { margin-top: 24px; font-size: 13px; color: var(--muted); }
+
+  /* ===== Reveal ===== */
+  .reveal { opacity: 0; transform: translateY(12px); transition: opacity .45s var(--ease-out), transform .45s var(--ease-out); }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal { opacity: 1; transform: none; transition: none; }
+    .stack i, .pf-fact { transition: none; }
+    .drawer-panel, .drawer-bg { transition: none; }
+  }
+
+  /* ===== Breakpoints ===== */
+  @media (min-width: 640px) {
+    .aspects, .distinct { grid-template-columns: 1fr 1fr; }
+    .area, .sup { grid-template-columns: minmax(0, 260px) 1fr; gap: 24px; }
+    .shift { grid-template-columns: 1fr 40px 1fr; }
+    .shift-arrow { transform: none; }
+  }
+  @media (min-width: 900px) {
+    .hero-inner { padding: 36px 32px 72px; }
+    .hero-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 48px; }
+    .layout { padding: 0 32px 100px; }
+    .roles { grid-template-columns: repeat(3, minmax(0,1fr)); }
+    .time { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+    .partner { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: end; }
+    .partner .warn { grid-column: 1 / -1; }
+    .prios { grid-template-columns: repeat(3, minmax(0,1fr)); }
+    .pf-row { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr) 56px; align-items: center; gap: 20px; }
+    .pf-pct { text-align: right; }
+  }
+  @media (max-width: 1099px) {
+    .sidebar { display: none; }
+    .mbar { display: block; }
+    .section { padding-top: 48px; scroll-margin-top: 64px; }
+    html { scroll-padding-top: 64px; }
+  }
+  @media (min-width: 1100px) and (max-width: 1239px) {
+    .roles { grid-template-columns: 1fr; }
+    .prios { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 720px) {
+    .ktable thead { display: none; }
+    .ktable, .ktable tbody, .ktable tr, .ktable td { display: block; width: 100% !important; }
+    .ktable tr { border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; margin-bottom: 12px; }
+    .ktable td { border: 0; padding: 4px 0; }
+    .ktable td.name { font-size: 17px; padding-bottom: 10px; }
+    .cell-label { display: block; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
+  }
+  @media (max-width: 420px) {
+    body { font-size: 15.5px; }
+    .hero-inner { padding: 20px 16px 40px; }
+    .layout { padding: 0 16px 64px; }
+    .brand { margin-bottom: 40px; }
+    .brand-logo { height: 48px; }
+    .kpi { padding: 18px 14px; }
+    .lead { font-size: 17px; }
+    .role, .aspect, .prio, .time, .partner { padding: 20px; }
+  }
+  @media print {
+    .sidebar, .mbar, .progress, .drawer { display: none !important; }
+    .reveal { opacity: 1; transform: none; }
+    .section { break-inside: avoid-page; }
+  }
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<!-- ===== Mobile TOC bar ===== -->
+<div class="mbar" id="mbar">
+  <div class="mbar-inner">
+    <div class="mbar-current" id="mbarCurrent">EBA Business Trip Concierge</div>
+    <button class="mbar-btn" id="tocOpen" aria-controls="drawer" aria-expanded="false">Зміст</button>
+  </div>
+</div>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-bg" data-close></div>
+  <div class="drawer-panel" role="dialog" aria-label="Зміст">
+    <div class="drawer-head"><span class="toc-title" style="padding:0">Зміст</span><button class="drawer-close" data-close>Закрити</button></div>
+    <nav class="toc" id="tocMobile"></nav>
+  </div>
+</div>
+
+<!-- ===== Block 1: Hero ===== -->
+<header class="hero" id="sec1">
+  <div class="hero-inner">
+    <div class="brand">
+      <img class="brand-logo" src="data:image/png;base64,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" alt="Європейська Бізнес Асоціація" width="257" height="120">
+    </div>
+    <div class="eyebrow">Business Trip Concierge: наступний етап розвитку</div>
+    <h1>EBA Business Trip Concierge</h1>
+    <div class="subtitle">Management Proposal 2027</div>
+    <div class="hero-grid">
+      <div class="position-card">
+        <div class="label">Запропонована посада</div>
+        <div class="title">Administrative and Business Travel Manager</div>
+        <div class="bar"></div>
+      </div>
+      <div class="hero-thesis">
+        <p>BTC вже функціонує як напрям інформаційної підтримки членських компаній EBA.</p>
+        <p><strong>Наступний крок</strong> — систематизувати його розвиток, посилити залучення компаній і розкрити фінансовий потенціал.</p>
+      </div>
+    </div>
+    <p class="draft-note">Робоча концепція для обговорення та погодження з керівництвом EBA.</p>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar" aria-label="Зміст">
+    <div class="toc-title">Зміст</div>
+    <nav class="toc" id="tocDesktop">
+      <a href="#sec1" data-t="Наступний етап"><span class="n">01</span>Наступний етап розвитку</a>
+      <a href="#sec2" data-t="Поточна роль"><span class="n">02</span>Поточна роль і відповідальність</a>
+      <a href="#sec3" data-t="Результати 2026"><span class="n">03</span>Результати 2026</a>
+      <a href="#sec4" data-t="Операційна модель"><span class="n">04</span>Операційна модель BTC</a>
+      <a href="#sec5" data-t="Обґрунтування"><span class="n">05</span>Обґрунтування переходу</a>
+      <a href="#sec6" data-t="Нова роль"><span class="n">06</span>Нова роль</a>
+      <a href="#sec7" data-t="Пріоритети 2027"><span class="n">07</span>Пріоритети 2027</a>
+      <a href="#sec8" data-t="KPI 2027"><span class="n">08</span>KPI 2027 — пропозиція</a>
+      <a href="#sec9" data-t="Підтримка EBA"><span class="n">09</span>Необхідна підтримка EBA</a>
+      <a href="#sec10" data-t="Довгострокове бачення"><span class="n">10</span>Довгострокове бачення</a>
+      <a href="#sec11" data-t="Для погодження"><span class="n">11</span>Пропозиція для погодження</a>
+    </nav>
+  </aside>
+
+  <main class="main">
+
+    <!-- ===== Block 2 ===== -->
+    <section class="section" id="sec2">
+      <div class="s-head reveal">
+        <div class="s-num"><span>02</span>Поточна роль</div>
+        <h2>Поточна роль та обсяг відповідальності</h2>
+        <p class="lead">Фактична роль охоплює три взаємопов’язані напрями роботи.</p>
+      </div>
+      <div class="roles">
+        <article class="role reveal">
+          <div class="role-top"><span class="role-idx">01</span><span class="role-share">50%</span></div>
+          <h3>Internal Business Travel</h3>
+          <ul class="list">
+            <li>Організація внутрішніх відряджень керівництва та співробітників EBA.</li>
+            <li>Пошук і координація маршрутів, квитків, проживання та трансферів.</li>
+            <li>Супровід процесу від запиту до організаційного завершення поїздки.</li>
+          </ul>
+          <div class="role-fact">Понад <b>40</b> запитів на відрядження у 2026 році</div>
+        </article>
+        <article class="role reveal">
+          <div class="role-top"><span class="role-idx">02</span><span class="role-share">40%</span></div>
+          <h3>Partnership Development &amp; Management</h3>
+          <ul class="list">
+            <li>Самостійний пошук і залучення партнерів.</li>
+            <li>Переговори та погодження спеціальних умов.</li>
+            <li>Запуск і комунікаційний супровід партнерських пропозицій.</li>
+            <li>Контроль актуальності умов і поновлення партнерств.</li>
+          </ul>
+          <div class="role-fact"><b>30</b> активних партнерств</div>
+        </article>
+        <article class="role reveal">
+          <div class="role-top"><span class="role-idx">03</span><span class="role-share">10%</span></div>
+          <h3>Business Trip Concierge</h3>
+          <ul class="list">
+            <li>Опрацювання запитів членських компаній.</li>
+            <li>Підготовка індивідуальних логістичних рішень.</li>
+            <li>Пошук та аналіз варіантів проживання.</li>
+            <li>Надання партнерських пропозицій і Travel Guide.</li>
+            <li>Координація комунікації з партнерами.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="time reveal">
+        <div>
+          <h3>Орієнтовний розподіл робочого часу</h3>
+          <div class="legend">
+            <div><span class="dot" style="background:var(--blue)"></span><span class="pct">50%</span>Внутрішні відрядження</div>
+            <div><span class="dot" style="background:var(--blue2)"></span><span class="pct">40%</span>Партнерства</div>
+            <div><span class="dot" style="background:var(--yellow)"></span><span class="pct">10%</span>Зовнішні запити BTC</div>
+          </div>
+        </div>
+        <div>
+          <div class="stack" role="img" aria-label="Розподіл часу: 50% внутрішні відрядження, 40% партнерства, 10% зовнішні запити BTC">
+            <i data-w="50"></i><i data-w="40"></i><i data-w="10"></i>
+          </div>
+          <p class="note">Це орієнтовна самооцінка навантаження, а не результат формального обліку часу.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Block 3 ===== -->
+    <section class="section" id="sec3">
+      <div class="s-head reveal">
+        <div class="s-num"><span>03</span>Факт 2026</div>
+        <h2>Результати 2026</h2>
+      </div>
+      <div class="kpis reveal">
+        <div class="kpi"><div class="v" data-count="30">30</div><div class="l">Активні партнерства</div></div>
+        <div class="kpi"><div class="v" data-count="16">16</div><div class="l">Зовнішні запити BTC</div></div>
+        <div class="kpi"><div class="v" data-count="10">10</div><div class="l">Запити, за якими компанії обрали запропоновані рішення</div></div>
+        <div class="kpi"><div class="v" data-count="163">163</div><div class="l">Підписники EBA Travel Lab</div></div>
+        <div class="kpi"><div class="v" data-count="1">1</div><div class="l">Залучений платний партнер</div></div>
+      </div>
+
+      <div class="partner reveal">
+        <div>
+          <div class="tag">Офіційний партнер BTC 2026–2027</div>
+          <h3>KY AVIA</h3>
+          <p style="margin-top:10px">За результатами залучення партнера EBA отримала благодійний внесок на статутну діяльність.</p>
+        </div>
+        <div class="sum">100 000 грн<small>благодійний внесок на статутну діяльність EBA</small></div>
+        <div class="warn">Внесок є благодійним внеском на статутну діяльність EBA, а не комерційним доходом BTC, комісією або оплатою туристичних послуг.</div>
+      </div>
+
+      <div class="pf reveal">
+        <h3>План і факт за основними KPI 2026</h3>
+        <div class="pf-row">
+          <div class="pf-meta"><span class="pf-name">Зовнішні запити</span><span class="pf-nums">факт <b>16</b> / план 100</span></div>
+          <div class="pf-track"><div class="pf-fact low" data-w="16"></div></div>
+          <div class="pf-pct low">16%</div>
+        </div>
+        <div class="pf-row">
+          <div class="pf-meta"><span class="pf-name">Активні партнерства</span><span class="pf-nums">факт <b>30</b> / план 30</span></div>
+          <div class="pf-track"><div class="pf-fact ok" data-w="100"></div></div>
+          <div class="pf-pct">100%</div>
+        </div>
+        <div class="pf-row">
+          <div class="pf-meta"><span class="pf-name">Підписники Telegram</span><span class="pf-nums">факт <b>163</b> / план 150</span></div>
+          <div class="pf-track"><div class="pf-fact ok" data-w="100"></div><span class="pf-plan" style="left:calc(150/163*100%)"></span></div>
+          <div class="pf-pct">109%</div>
+        </div>
+        <div class="pf-row">
+          <div class="pf-meta"><span class="pf-name">Платні партнери</span><span class="pf-nums">факт <b>1</b> / план 1</span></div>
+          <div class="pf-track"><div class="pf-fact ok" data-w="100"></div></div>
+          <div class="pf-pct">100%</div>
+        </div>
+        <div class="pf-key"><span><i></i>План виконано</span><span><i class="l"></i>Нижче плану</span><span><i class="p"></i>Рівень плану (якщо перевиконано)</span></div>
+      </div>
+
+      <div class="conclusion reveal">
+        <div class="t">Підсумковий висновок</div>
+        <p>Партнерська мережа та залучення платного партнера підтвердили практичний потенціал напряму. Водночас кількість зовнішніх запитів свідчить про необхідність посилення комунікацій, популяризації та залучення членських компаній.</p>
+      </div>
+    </section>
+
+    <!-- ===== Block: Operational model (з документа) ===== -->
+    <section class="section" id="sec4">
+      <div class="s-head reveal">
+        <div class="s-num"><span>04</span>Створена база</div>
+        <h2>Запуск операційної моделі BTC</h2>
+        <p class="lead">Базова партнерська мережа та операційні інструменти BTC вже створені.</p>
+      </div>
+      <div class="steps reveal">
+        <div class="step"><p>Створено окрему сторінку BTC на сайті EBA та форму для подання запитів членськими компаніями.</p></div>
+        <div class="step"><p>Сформовано процес опрацювання звернень і комунікації з компаніями.</p></div>
+        <div class="step"><p>Підготовлено шаблони для аналізу логістики та варіантів проживання.</p></div>
+        <div class="step"><p>Налагоджено підготовку Travel Guides та інтерактивних карт за потреби.</p></div>
+        <div class="step"><p>Запроваджено облік запитів і відстеження їхнього статусу, а також подальший контакт із компаніями для отримання зворотного зв’язку.</p></div>
+      </div>
+      <p class="note reveal">За 10 запитами компанії обрали один або декілька запропонованих варіантів. Це показник використання рекомендацій, а не підтвердження завершення всіх поїздок.</p>
+    </section>
+
+    <!-- ===== Block 4 ===== -->
+    <section class="section" id="sec5">
+      <div class="s-head reveal">
+        <div class="s-num"><span>05</span>Обґрунтування</div>
+        <h2>Обґрунтування переходу на нову посаду</h2>
+      </div>
+      <p class="thesis reveal">Поточний функціонал і рівень відповідальності вже виходять за межі суто координаційної роботи.</p>
+
+      <div class="aspects">
+        <div class="aspect reveal">
+          <div class="k">Аспект 1</div>
+          <h3>Формалізація</h3>
+          <p style="margin-top:8px">Формалізація фактичного рівня відповідальності, який уже існує.</p>
+        </div>
+        <div class="aspect reveal">
+          <div class="k">Аспект 2</div>
+          <h3>Наступний етап</h3>
+          <p style="margin-top:8px">Перехід до наступного етапу — системного розвитку BTC.</p>
+        </div>
+      </div>
+
+      <div class="scope reveal">
+        <h3>Роль включає не лише виконання операційних завдань, а й:</h3>
+        <div class="chips">
+          <span class="chip">Самостійне управління партнерською мережею</span>
+          <span class="chip">Переговори та погодження умов співпраці</span>
+          <span class="chip">Розвиток партнерських можливостей</span>
+          <span class="chip">Управління зовнішніми запитами</span>
+          <span class="chip">Планування та виконання KPI</span>
+          <span class="chip">Підготовку пропозицій щодо розвитку напряму</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Block 5 ===== -->
+    <section class="section" id="sec6">
+      <div class="s-head reveal">
+        <div class="s-num"><span>06</span>Нова роль</div>
+        <h2>Нова роль: Administrative and Business Travel Manager</h2>
+      </div>
+
+      <div class="shift reveal">
+        <div class="shift-card"><div class="k">Поточна посада</div><div class="r">Coordinator</div></div>
+        <div class="shift-arrow" aria-hidden="true">→</div>
+        <div class="shift-card to"><div class="k">Пропозиція 2027</div><div class="r">Administrative and Business Travel Manager</div></div>
+      </div>
+
+      <div class="keep reveal">
+        <h3>На першому етапі всі поточні функції залишаються за посадою</h3>
+        <p>Внутрішні відрядження та адміністративні обов’язки зберігаються. Нова посада не означає перехід виключно на BTC: це поєднана роль.</p>
+      </div>
+
+      <p class="muted reveal" style="margin-bottom:12px">Додатково закріплюються такі напрями відповідальності:</p>
+      <div class="areas reveal">
+        <div class="area">
+          <div class="area-name"><i class="base">Зберігається</i>Administrative &amp; Internal Business Travel</div>
+          <p>Збереження відповідальності за організацію внутрішніх відряджень та поточні адміністративні процеси.</p>
+        </div>
+        <div class="area">
+          <div class="area-name"><i class="new">Нове</i>Direction Development</div>
+          <p>Планування та розвиток BTC, визначення пріоритетів і напрямів зростання.</p>
+        </div>
+        <div class="area">
+          <div class="area-name"><i class="new">Нове</i>Partnership Development</div>
+          <p>Розвиток партнерської мережі, покращення умов співпраці та залучення нових партнерів.</p>
+        </div>
+        <div class="area">
+          <div class="area-name"><i class="new">Нове</i>Member Companies Engagement</div>
+          <p>Збільшення кількості компаній, які користуються можливостями BTC, та підвищення обізнаності про напрям.</p>
+        </div>
+        <div class="area">
+          <div class="area-name"><i class="new">Нове</i>Financial Development</div>
+          <p>Пошук можливостей додаткового фінансування та доходу для EBA, розвиток платних партнерських пропозицій, опрацювання варіантів монетизації разом із керівництвом і відповідними департаментами.</p>
+        </div>
+      </div>
+      <p class="note reveal">Фінансові, юридичні та бюджетні рішення, які виходять за межі погоджених повноважень Manager, приймаються керівництвом EBA за участі відповідних департаментів.</p>
+    </section>
+
+    <!-- ===== Block 6 ===== -->
+    <section class="section" id="sec7">
+      <div class="s-head reveal">
+        <div class="s-num"><span>07</span>Стратегія</div>
+        <h2>Пріоритети розвитку BTC на 2027</h2>
+      </div>
+      <div class="prios">
+        <article class="prio reveal">
+          <div class="no">1</div>
+          <h3>Залучення членських компаній</h3>
+          <ul class="list">
+            <li>Збільшення кількості компаній-користувачів.</li>
+            <li>1–2 загальні онлайн-презентації BTC протягом року.</li>
+            <li>Представлення напряму на заходах EBA.</li>
+            <li>Персональна комунікація із зацікавленими компаніями.</li>
+            <li>Підтримка з боку членського департаменту та комунікацій.</li>
+          </ul>
+        </article>
+        <article class="prio reveal">
+          <div class="no">2</div>
+          <h3>Розвиток партнерської мережі</h3>
+          <ul class="list">
+            <li>Збереження та поновлення чинних партнерств.</li>
+            <li>Залучення нових партнерів.</li>
+            <li>Покращення спеціальних умов для членських компаній.</li>
+            <li>Розвиток платних партнерських можливостей.</li>
+          </ul>
+        </article>
+        <article class="prio reveal">
+          <div class="no">3</div>
+          <h3>Фінансова ефективність</h3>
+          <ul class="list y">
+            <li>Пошук додаткових можливостей фінансування.</li>
+            <li>Опрацювання платних пропозицій і партнерських форматів.</li>
+            <li>Визначення реалістичного підходу до покриття витрат та створення фінансової цінності для EBA.</li>
+            <li>Спільне опрацювання механізмів із фінансовим і юридичним департаментами.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Block 7 ===== -->
+    <section class="section" id="sec8">
+      <div class="s-head reveal">
+        <div class="s-num"><span>08</span>Ціль 2027</div>
+        <h2>KPI 2027 — пропозиція</h2>
+        <div class="badge">Попередні цільові значення, потребують погодження керівництвом</div>
+      </div>
+      <table class="ktable reveal">
+        <thead><tr><th>KPI</th><th>Ціль на 2027</th><th>Факт 2026</th><th>Коментар</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="name">Зовнішні запити від членських компаній</td>
+            <td class="goal"><span class="cell-label">Ціль на 2027</span><b>50</b></td>
+            <td class="base"><span class="cell-label">Факт 2026</span>16</td>
+            <td class="comm"><span class="cell-label">Коментар</span>Основний показник реального використання BTC.</td>
+          </tr>
+          <tr>
+            <td class="name">Активні партнерства</td>
+            <td class="goal"><span class="cell-label">Ціль на 2027</span><b>35–40</b></td>
+            <td class="base"><span class="cell-label">Факт 2026</span>30</td>
+            <td class="comm"><span class="cell-label">Коментар</span>За умови збереження актуальності та практичної цінності партнерств.</td>
+          </tr>
+          <tr>
+            <td class="name">Нові платні партнери</td>
+            <td class="goal"><span class="cell-label">Ціль на 2027</span><b>2</b></td>
+            <td class="base"><span class="cell-label">Факт 2026</span>1</td>
+            <td class="comm"><span class="cell-label">Коментар</span>Партнери з погодженими фінансовими умовами для EBA; не плутати з благодійними внесками.</td>
+          </tr>
+          <tr>
+            <td class="name">Підхід до фінансової моделі BTC</td>
+            <td class="goal"><span class="cell-label">Ціль на 2027</span><b class="txt">Підготувати та погодити</b></td>
+            <td class="base"><span class="cell-label">Факт 2026</span>—</td>
+            <td class="comm"><span class="cell-label">Коментар</span>Спільно з керівництвом і відповідними департаментами.</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="deps">
+        <div class="dep reveal">Показник у 50 зовнішніх запитів є попередньою ціллю на основі фактичних 16 запитів у 2026 році та очікуваного розширення комунікаційної підтримки. Його доцільно затверджувати разом із погодженням інструментів залучення компаній.</div>
+        <div class="dep y reveal">Досягнення цілей із залучення компаній залежить не лише від роботи менеджера, а й від комунікаційної та організаційної підтримки EBA.</div>
+        <div class="dep reveal">Фінансовий підхід має бути опрацьований спільно з керівництвом і відповідними департаментами, а не самостійно менеджером напряму.</div>
+      </div>
+      <p class="note reveal">Додатково, без окремого кількісного KPI: відстежувати кількість компаній, які скористалися запропонованими рішеннями, та їхній зворотний зв’язок. Остаточне рішення щодо використання рекомендацій приймає компанія.</p>
+    </section>
+
+    <!-- ===== Block 8 ===== -->
+    <section class="section" id="sec9">
+      <div class="s-head reveal">
+        <div class="s-num"><span>09</span>Взаємодія</div>
+        <h2>Необхідна підтримка EBA</h2>
+        <p class="lead">Для реалізації плану потрібна міждепартаментна взаємодія.</p>
+      </div>
+      <div class="hub reveal"><b>BTC</b>взаємодіє з<span>Marketing &amp; Communications</span><span>Membership</span><span>Management</span><span>Finance &amp; Legal</span></div>
+      <div class="support reveal">
+        <div class="sup"><div class="sup-name">Marketing &amp; Communications</div><p>Просування BTC, анонси, інформаційні матеріали та партнерські комунікації.</p></div>
+        <div class="sup"><div class="sup-name">Membership Department</div><p>Інформування членських компаній, представлення BTC на зустрічах і заходах.</p></div>
+        <div class="sup"><div class="sup-name">Management</div><p>Погодження пріоритетів, KPI, стратегічних рішень та необхідних ресурсів.</p></div>
+        <div class="sup"><div class="sup-name">Finance &amp; Legal</div><p>Опрацювання фінансових механізмів, платних пропозицій і юридичних умов партнерств.</p></div>
+      </div>
+    </section>
+
+    <!-- ===== Block 9 ===== -->
+    <section class="section" id="sec10">
+      <div class="s-head reveal">
+        <div class="s-num"><span>10</span>Перспектива</div>
+        <h2>Довгострокове бачення: BTC як окремий напрям EBA</h2>
+      </div>
+
+      <div class="road">
+        <div class="stage now reveal">
+          <span class="dot"></span>
+          <div class="when">Етап 1 · 2027 · пропозиція зараз</div>
+          <h3>Administrative and Business Travel Manager</h3>
+          <div class="stage-box">Поточний функціонал зберігається: внутрішні відрядження, адміністративні процеси, партнерства. Паралельно — системний розвиток BTC.</div>
+        </div>
+        <div class="stage cond reveal">
+          <span class="dot"></span>
+          <div class="when">Умови переходу до наступного етапу</div>
+          <h3>Підтвердження життєздатності</h3>
+          <div class="stage-box">
+            <ul class="list y">
+              <li>Стабільний попит з боку членських компаній.</li>
+              <li>Фінансова доцільність.</li>
+              <li>Потреба в додаткових ресурсах.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="stage future reveal">
+          <span class="dot"></span>
+          <div class="when">Етап 2 · у перспективі</div>
+          <h3>Business Trip Concierge — самостійний напрям</h3>
+          <div class="stage-box">
+            <ul class="list">
+              <li>Власні цілі та KPI.</li>
+              <li>Зрозуміла фінансова модель.</li>
+              <li>Окремі ресурси.</li>
+              <li>Команда відповідно до реального обсягу роботи.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="distinct reveal">
+        <div><div class="k">Пропозиція зараз</div>Перехід на посаду Administrative and Business Travel Manager із збереженням поточних обов’язків.</div>
+        <div><div class="k">Можливість у майбутньому</div>Створення окремого напряму є наступним етапом, а не умовою негайного переходу на нову посаду.</div>
+      </div>
+    </section>
+
+    <!-- ===== Block 10 ===== -->
+    <section class="section" id="sec11">
+      <div class="s-head reveal">
+        <div class="s-num"><span>11</span>Рішення</div>
+        <h2>Пропозиція для погодження</h2>
+      </div>
+      <ol class="approve reveal">
+        <li>Затвердити перехід на посаду Administrative and Business Travel Manager.</li>
+        <li>Оновити посадові обов’язки відповідно до фактичного функціоналу та додаткової відповідальності за розвиток BTC.</li>
+        <li>Погодити KPI на 2027 рік і необхідні інструменти міждепартаментної підтримки.</li>
+        <li>Визначити спільно з відповідними департаментами порядок опрацювання фінансових і партнерських можливостей BTC.</li>
+        <li>Розглядати створення окремого напряму BTC як наступний етап за результатами розвитку та підтвердження його життєздатності.</li>
+      </ol>
+      <div class="final reveal">
+        <div class="t">Фінальна думка</div>
+        <p>Business Trip Concierge має потенціал стати не лише інструментом підтримки членських компаній, а й напрямом, який створює додаткову цінність та фінансові можливості для EBA.</p>
+      </div>
+      <p class="footer-note">Цілі та формулювання є робочою пропозицією для обговорення й погодження з керівництвом EBA.</p>
+    </section>
+
+  </main>
+</div>
+
+<script>
+(function () {
+  const desktop = document.getElementById('tocDesktop');
+  const mobile = document.getElementById('tocMobile');
+  mobile.innerHTML = desktop.innerHTML;
+  const links = document.querySelectorAll('.toc a');
+  const ids = [...desktop.querySelectorAll('a')].map(a => a.getAttribute('href').slice(1));
+  const sections = ids.map(id => document.getElementById(id));
+  const current = document.getElementById('mbarCurrent');
+  const drawer = document.getElementById('drawer');
+  const openBtn = document.getElementById('tocOpen');
+
+  function setDrawer(open) {
+    drawer.classList.toggle('open', open);
+    drawer.setAttribute('aria-hidden', String(!open));
+    openBtn.setAttribute('aria-expanded', String(open));
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+  openBtn.addEventListener('click', () => setDrawer(true));
+  drawer.querySelectorAll('[data-close]').forEach(el => el.addEventListener('click', () => setDrawer(false)));
+  mobile.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setDrawer(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') setDrawer(false); });
+
+  // Активний пункт змісту + прогрес
+  const progress = document.getElementById('progress');
+  function onScroll() {
+    const y = window.scrollY;
+    const h = document.documentElement.scrollHeight - innerHeight;
+    progress.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
+    const mark = y + innerHeight * 0.3;
+    let active = 0;
+    sections.forEach((s, i) => { if (s && s.offsetTop <= mark) active = i; });
+    if (innerHeight + y >= document.documentElement.scrollHeight - 4) active = sections.length - 1;
+    links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + ids[active]));
+    const a = desktop.querySelectorAll('a')[active];
+    current.textContent = active === 0 ? 'EBA Business Trip Concierge' : a.dataset.t;
+  }
+  addEventListener('scroll', onScroll, { passive: true });
+  addEventListener('resize', onScroll);
+  onScroll();
+
+  // Поява блоків і анімація діаграм
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function fillBars(root) {
+    root.querySelectorAll('[data-w]').forEach(el => { el.style.width = el.dataset.w + '%'; });
+  }
+  function countUp(el) {
+    const end = +el.dataset.count;
+    if (reduce || end < 5) { el.textContent = end; return; }
+    const t0 = performance.now(), dur = 700;
+    (function step(t) {
+      const p = Math.min(1, (t - t0) / dur);
+      el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
+      if (p < 1) requestAnimationFrame(step);
+    })(t0);
+  }
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (!en.isIntersecting) return;
+      const el = en.target;
+      el.classList.add('in');
+      fillBars(el);
+      el.querySelectorAll('[data-count]').forEach(countUp);
+      io.unobserve(el);
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }) : null;
+  document.querySelectorAll('.reveal').forEach(el => {
+    if (io && !reduce) io.observe(el);
+    else { el.classList.add('in'); fillBars(el); }
+  });
+})();
+</script>
+</body>
+</html>
