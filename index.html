@@ -252,6 +252,13 @@
   .distinct div { border-radius: var(--radius); padding: 18px 20px; background: var(--bg-tint); }
   .distinct .k { font-size: 12px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: var(--blue); margin-bottom: 6px; }
 
+  .conds { list-style: none; counter-reset: c; display: grid; gap: 14px; }
+  .conds li { counter-increment: c; display: grid; grid-template-columns: 28px 1fr; gap: 12px; }
+  .conds li::before { content: counter(c); width: 24px; height: 24px; border-radius: 50%; background: var(--yellow); color: var(--blue-ink); font-size: 13px; font-weight: 700; display: grid; place-items: center; margin-top: 1px; }
+  .extra { margin: 8px 0 24px; border: 1px dashed var(--blue-line); border-radius: var(--radius); padding: 22px 24px; display: grid; gap: 12px; }
+  .extra .k { font-size: 12px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: var(--blue); }
+  .extra .note { margin-top: 4px; }
+
   /* ===== Block 10: Approval ===== */
   .approve { display: grid; gap: 0; counter-reset: a; border-top: 1px solid var(--line); }
   .approve li { list-style: none; counter-increment: a; display: grid; grid-template-columns: 40px 1fr; gap: 14px; padding: 18px 0; border-bottom: 1px solid var(--line); font-size: 16.5px; }
@@ -351,7 +358,6 @@
     </div>
     <div class="eyebrow">Business Trip Concierge: наступний етап розвитку</div>
     <h1>EBA Business Trip Concierge</h1>
-    <div class="subtitle">Management Proposal 2027</div>
     <div class="hero-grid">
       <div class="position-card">
         <div class="label">Запропонована посада</div>
@@ -403,7 +409,7 @@
             <li>Пошук і координація маршрутів, квитків, проживання та трансферів.</li>
             <li>Супровід процесу від запиту до організаційного завершення поїздки.</li>
           </ul>
-          <div class="role-fact">Понад <b>40</b> запитів на відрядження у 2026 році</div>
+          <div class="role-fact"><b>50</b> запитів на відрядження у 2026 році</div>
         </article>
         <article class="role reveal">
           <div class="role-top"><span class="role-idx">02</span><span class="role-share">40%</span></div>
@@ -422,7 +428,7 @@
           <ul class="list">
             <li>Опрацювання запитів членських компаній.</li>
             <li>Підготовка індивідуальних логістичних рішень.</li>
-            <li>Пошук та аналіз варіантів проживання.</li>
+            <li>Пошук, аналіз та підбір варіантів проживання відповідно до індивідуальних потреб компанії.</li>
             <li>Надання партнерських пропозицій і Travel Guide.</li>
             <li>Координація комунікації з партнерами.</li>
           </ul>
@@ -434,12 +440,12 @@
           <h3>Орієнтовний розподіл робочого часу</h3>
           <div class="legend">
             <div><span class="dot" style="background:var(--blue)"></span><span class="pct">50%</span>Внутрішні відрядження</div>
-            <div><span class="dot" style="background:var(--blue2)"></span><span class="pct">40%</span>Партнерства</div>
-            <div><span class="dot" style="background:var(--yellow)"></span><span class="pct">10%</span>Зовнішні запити BTC</div>
+            <div><span class="dot" style="background:var(--blue2)"></span><span class="pct">40%</span>Розвиток та управління партнерською мережею</div>
+            <div><span class="dot" style="background:var(--yellow)"></span><span class="pct">10%</span>Зовнішні запити та інформаційний супровід BTC</div>
           </div>
         </div>
         <div>
-          <div class="stack" role="img" aria-label="Розподіл часу: 50% внутрішні відрядження, 40% партнерства, 10% зовнішні запити BTC">
+          <div class="stack" role="img" aria-label="Розподіл часу: 50% внутрішні відрядження, 40% розвиток та управління партнерською мережею, 10% зовнішні запити та інформаційний супровід BTC">
             <i data-w="50"></i><i data-w="40"></i><i data-w="10"></i>
           </div>
           <p class="note">Це орієнтовна самооцінка навантаження, а не результат формального обліку часу.</p>
@@ -464,11 +470,10 @@
       <div class="partner reveal">
         <div>
           <div class="tag">Офіційний партнер BTC 2026–2027</div>
-          <h3>KY AVIA</h3>
-          <p style="margin-top:10px">За результатами залучення партнера EBA отримала благодійний внесок на статутну діяльність.</p>
+          <h3>KIYAVIA</h3>
+          <p style="margin-top:10px">Фінансовий результат залучення офіційного партнера Business Trip Concierge.</p>
         </div>
-        <div class="sum">100 000 грн<small>благодійний внесок на статутну діяльність EBA</small></div>
-        <div class="warn">Внесок є благодійним внеском на статутну діяльність EBA, а не комерційним доходом BTC, комісією або оплатою туристичних послуг.</div>
+        <div class="sum">100 000 грн</div>
       </div>
 
       <div class="pf reveal">
@@ -493,6 +498,11 @@
           <div class="pf-track"><div class="pf-fact ok" data-w="100"></div></div>
           <div class="pf-pct">100%</div>
         </div>
+        <div class="pf-row">
+          <div class="pf-meta"><span class="pf-name">Система лояльності — охоплення членів EBA</span><span class="pf-nums">факт <b>218</b> / план 142</span></div>
+          <div class="pf-track"><div class="pf-fact ok" data-w="100"></div><span class="pf-plan" style="left:calc(142/218*100%)"></span></div>
+          <div class="pf-pct">153,5%</div>
+        </div>
         <div class="pf-key"><span><i></i>План виконано</span><span><i class="l"></i>Нижче плану</span><span><i class="p"></i>Рівень плану (якщо перевиконано)</span></div>
       </div>
 
@@ -513,10 +523,10 @@
         <div class="step"><p>Створено окрему сторінку BTC на сайті EBA та форму для подання запитів членськими компаніями.</p></div>
         <div class="step"><p>Сформовано процес опрацювання звернень і комунікації з компаніями.</p></div>
         <div class="step"><p>Підготовлено шаблони для аналізу логістики та варіантів проживання.</p></div>
-        <div class="step"><p>Налагоджено підготовку Travel Guides та інтерактивних карт за потреби.</p></div>
+        <div class="step"><p>Налагоджено підготовку та формат Travel Guides та інтерактивних карт за потреби.</p></div>
         <div class="step"><p>Запроваджено облік запитів і відстеження їхнього статусу, а також подальший контакт із компаніями для отримання зворотного зв’язку.</p></div>
       </div>
-      <p class="note reveal">За 10 запитами компанії обрали один або декілька запропонованих варіантів. Це показник використання рекомендацій, а не підтвердження завершення всіх поїздок.</p>
+      <p class="note reveal">За 10 із 16 запитів компанії обрали один або декілька запропонованих варіантів логістики та/або проживання, що підтверджує практичну цінність і релевантність наданих рекомендацій.</p>
     </section>
 
     <!-- ===== Block 4 ===== -->
@@ -611,6 +621,7 @@
             <li>Збільшення кількості компаній-користувачів.</li>
             <li>1–2 загальні онлайн-презентації BTC протягом року.</li>
             <li>Представлення напряму на заходах EBA.</li>
+            <li>Адресні інформаційні розсилки та дайджести для релевантних аудиторій членських компаній.</li>
             <li>Персональна комунікація із зацікавленими компаніями.</li>
             <li>Підтримка з боку членського департаменту та комунікацій.</li>
           </ul>
@@ -631,8 +642,7 @@
           <ul class="list y">
             <li>Пошук додаткових можливостей фінансування.</li>
             <li>Опрацювання платних пропозицій і партнерських форматів.</li>
-            <li>Визначення реалістичного підходу до покриття витрат та створення фінансової цінності для EBA.</li>
-            <li>Спільне опрацювання механізмів із фінансовим і юридичним департаментами.</li>
+            <li>Пошук і розвиток додаткових можливостей для створення фінансової цінності EBA.</li>
           </ul>
         </article>
       </div>
@@ -650,7 +660,7 @@
         <tbody>
           <tr>
             <td class="name">Зовнішні запити від членських компаній</td>
-            <td class="goal"><span class="cell-label">Ціль на 2027</span><b>50</b></td>
+            <td class="goal"><span class="cell-label">Ціль на 2027</span><b>100</b></td>
             <td class="base"><span class="cell-label">Факт 2026</span>16</td>
             <td class="comm"><span class="cell-label">Коментар</span>Основний показник реального використання BTC.</td>
           </tr>
@@ -658,7 +668,7 @@
             <td class="name">Активні партнерства</td>
             <td class="goal"><span class="cell-label">Ціль на 2027</span><b>35–40</b></td>
             <td class="base"><span class="cell-label">Факт 2026</span>30</td>
-            <td class="comm"><span class="cell-label">Коментар</span>За умови збереження актуальності та практичної цінності партнерств.</td>
+            <td class="comm"><span class="cell-label">Коментар</span>Збереження чинних партнерств та залучення нових партнерів за умови актуальності й практичної цінності пропозицій.</td>
           </tr>
           <tr>
             <td class="name">Нові платні партнери</td>
@@ -675,9 +685,8 @@
         </tbody>
       </table>
       <div class="deps">
-        <div class="dep reveal">Показник у 50 зовнішніх запитів є попередньою ціллю на основі фактичних 16 запитів у 2026 році та очікуваного розширення комунікаційної підтримки. Його доцільно затверджувати разом із погодженням інструментів залучення компаній.</div>
+        <div class="dep reveal">Показник у 100 зовнішніх запитів є попередньою ціллю на основі фактичних 16 запитів у 2026 році та очікуваного розширення комунікаційної підтримки.</div>
         <div class="dep y reveal">Досягнення цілей із залучення компаній залежить не лише від роботи менеджера, а й від комунікаційної та організаційної підтримки EBA.</div>
-        <div class="dep reveal">Фінансовий підхід має бути опрацьований спільно з керівництвом і відповідними департаментами, а не самостійно менеджером напряму.</div>
       </div>
       <p class="note reveal">Додатково, без окремого кількісного KPI: відстежувати кількість компаній, які скористалися запропонованими рішеннями, та їхній зворотний зв’язок. Остаточне рішення щодо використання рекомендацій приймає компанія.</p>
     </section>
@@ -689,12 +698,12 @@
         <h2>Необхідна підтримка EBA</h2>
         <p class="lead">Для реалізації плану потрібна міждепартаментна взаємодія.</p>
       </div>
-      <div class="hub reveal"><b>BTC</b>взаємодіє з<span>Marketing &amp; Communications</span><span>Membership</span><span>Management</span><span>Finance &amp; Legal</span></div>
+      <div class="hub reveal"><b>BTC</b>взаємодіє з<span>Communications Department</span><span>Membership / Event Department</span><span>Management Team</span><span>Senior Manager &amp; Team Lead</span></div>
       <div class="support reveal">
-        <div class="sup"><div class="sup-name">Marketing &amp; Communications</div><p>Просування BTC, анонси, інформаційні матеріали та партнерські комунікації.</p></div>
-        <div class="sup"><div class="sup-name">Membership Department</div><p>Інформування членських компаній, представлення BTC на зустрічах і заходах.</p></div>
-        <div class="sup"><div class="sup-name">Management</div><p>Погодження пріоритетів, KPI, стратегічних рішень та необхідних ресурсів.</p></div>
-        <div class="sup"><div class="sup-name">Finance &amp; Legal</div><p>Опрацювання фінансових механізмів, платних пропозицій і юридичних умов партнерств.</p></div>
+        <div class="sup"><div class="sup-name">Communications Department</div><p>Просування BTC, анонси, інформаційні матеріали та партнерські комунікації.</p></div>
+        <div class="sup"><div class="sup-name">Membership Department / Event Department</div><p>Інформування членських компаній про напрям та можливості Business Trip Concierge під час звернень щодо участі в міжнародних заходах та подіях EBA (в Україні й за кордоном), із подальшим перенаправленням зацікавлених компаній до менеджерки напряму BTC.</p></div>
+        <div class="sup"><div class="sup-name">Management Team</div><p>Погодження пріоритетів, KPI, стратегічних рішень та необхідних ресурсів.</p></div>
+        <div class="sup"><div class="sup-name">Senior Manager &amp; Team Lead</div><p>Опрацювання фінансових механізмів, платних пропозицій і юридичних умов партнерств.</p></div>
       </div>
     </section>
 
@@ -714,14 +723,14 @@
         </div>
         <div class="stage cond reveal">
           <span class="dot"></span>
-          <div class="when">Умови переходу до наступного етапу</div>
+          <div class="when">Умови переходу до наступного етапу розвитку</div>
           <h3>Підтвердження життєздатності</h3>
           <div class="stage-box">
-            <ul class="list y">
-              <li>Стабільний попит з боку членських компаній.</li>
-              <li>Фінансова доцільність.</li>
-              <li>Потреба в додаткових ресурсах.</li>
-            </ul>
+            <ol class="conds">
+              <li><span><strong>Сформований стабільний попит з боку членських компаній</strong> — регулярні звернення та зростання кількості компаній-користувачів Business Trip Concierge.</span></li>
+              <li><span><strong>Підтверджена фінансова доцільність напряму</strong> — наявність достатніх фінансових надходжень для забезпечення його самостійного функціонування, подальшого розвитку та масштабування.</span></li>
+              <li><span><strong>Обґрунтована потреба в додаткових ресурсах</strong> — залучення окремого фахівця або формування команди для забезпечення операційної діяльності та подальшого розвитку напряму зі зростанням попиту.</span></li>
+            </ol>
           </div>
         </div>
         <div class="stage future reveal">
@@ -731,12 +740,23 @@
           <div class="stage-box">
             <ul class="list">
               <li>Власні цілі та KPI.</li>
-              <li>Зрозуміла фінансова модель.</li>
-              <li>Окремі ресурси.</li>
+              <li>Самостійна та фінансово стійка модель функціонування.</li>
+              <li>Окремі оперативні та фінансові ресурси.</li>
               <li>Команда відповідно до реального обсягу роботи.</li>
             </ul>
           </div>
         </div>
+      </div>
+
+      <div class="extra reveal">
+        <div class="k">Перспективні можливості розвитку напряму</div>
+        <p>Окрім основної діяльності Business Trip Concierge, у перспективі можна розглядати додаткові формати взаємодії з компаніями-членами EBA та партнерами:</p>
+        <ul class="list">
+          <li>Проведення тематичних зустрічей, лекцій та екскурсій.</li>
+          <li>Організація додаткових активностей у межах ділових подорожей та міжнародних заходів.</li>
+          <li>Розвиток спеціальних партнерських форматів і пропозицій, що можуть створювати додаткову фінансову цінність і окрему модель для напряму.</li>
+        </ul>
+        <p class="note">Реалізація таких ініціатив може розглядатися на наступних етапах розвитку BTC за умови наявності часу та операційних ресурсів для їх опрацювання й реалізації, а також для створення відповідного попиту.</p>
       </div>
 
       <div class="distinct reveal">
@@ -753,14 +773,13 @@
       </div>
       <ol class="approve reveal">
         <li>Затвердити перехід на посаду Administrative and Business Travel Manager.</li>
-        <li>Оновити посадові обов’язки відповідно до фактичного функціоналу та додаткової відповідальності за розвиток BTC.</li>
-        <li>Погодити KPI на 2027 рік і необхідні інструменти міждепартаментної підтримки.</li>
-        <li>Визначити спільно з відповідними департаментами порядок опрацювання фінансових і партнерських можливостей BTC.</li>
+        <li>Перегляд та оновлення посадових обов’язків відповідно до фактичного функціоналу, рівня відповідальності та нових завдань.</li>
+        <li>Узгодження цільових KPI на 2027 рік відповідно до оновленої ролі та стратегічних завдань Business Trip Concierge.</li>
         <li>Розглядати створення окремого напряму BTC як наступний етап за результатами розвитку та підтвердження його життєздатності.</li>
       </ol>
       <div class="final reveal">
         <div class="t">Фінальна думка</div>
-        <p>Business Trip Concierge має потенціал стати не лише інструментом підтримки членських компаній, а й напрямом, який створює додаткову цінність та фінансові можливості для EBA.</p>
+        <p>Business Trip Concierge має потенціал стати не лише інструментом підтримки членських компаній, а й повноцінним напрямом, що створює додаткову цінність для бізнес-спільноти EBA та відкриває нові фінансові можливості для Асоціації.</p>
       </div>
       <p class="footer-note">Цілі та формулювання є робочою пропозицією для обговорення й погодження з керівництвом EBA.</p>
     </section>
